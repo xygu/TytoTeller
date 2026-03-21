@@ -1,0 +1,6 @@
+*.pyc
+*.pyd
+*.png
+build/
+pdfreader/
+out_html/
