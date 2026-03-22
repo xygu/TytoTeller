@@ -1,5 +1,1 @@
-
-pymupdf4llm>=0.0.17
-unstructured[pdf]>=0.16.0
-docling>=2.0.0
-markdown>=3.5
+-r ../requirements.txt

@@ -2,5 +2,13 @@
 *.pyd
 *.png
 build/
+dist-build/
+_*/
 pdfreader/
 out_html/
+.venv/
+.venv-pack/
+dist-lean*/
+out_file/
+
+

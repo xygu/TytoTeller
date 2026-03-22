@@ -1,1 +1,3 @@
-pymupdf>=1.24.0
+pymupdf4llm>=0.0.17
+markdown>=3.5
+pyinstaller>=6.0
